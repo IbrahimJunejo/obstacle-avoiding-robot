@@ -4,11 +4,6 @@ An Arduino-based obstacle avoiding robot that uses an ultrasonic sensor to scan 
 
 ---
 
-## 📹 Demo
-*(Add your video link here)*
-
----
-
 ## 🧠 How It Works
 
 1. Robot moves forward continuously
