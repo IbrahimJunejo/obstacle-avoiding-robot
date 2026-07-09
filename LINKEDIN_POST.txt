@@ -1,0 +1,25 @@
+🤖 I just completed my first obstacle avoiding robot built from scratch!
+
+After days of debugging ground loops, voltage issues, and motor direction problems — it's finally working!
+
+The robot uses an ultrasonic sensor to scan its surroundings in steps, measures the distance on both left and right sides, and intelligently turns toward the most free space instead of just randomly picking a direction.
+
+🔧 Components used:
+• Arduino Uno
+• HC-SR04 Ultrasonic Sensor
+• L298N Motor Driver
+• 2x 18650 Li-ion Batteries
+• 2x DC Gear Motors
+
+💡 Key challenges I solved along the way:
+• Ground loop issue between Arduino and L298N
+• Insufficient voltage (Li-ion batteries were the fix!)
+• Motor speed imbalance between left and right
+• Robot getting stuck under furniture (fixed with earlier detection)
+
+📂 Full code, wiring diagram, and instructions are available on my GitHub for anyone who wants to build their own:
+👉 [Your GitHub Link Here]
+
+This is just the beginning — next step is adding Bluetooth control or a servo-mounted sensor for smarter navigation!
+
+#Arduino #Robotics #DIY #Electronics #Maker #Engineering #OpenSource
